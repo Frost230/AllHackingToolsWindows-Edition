@@ -1,4 +1,5 @@
 
+# -*- coding: utf-8 -*-
 import os
 import time
 import sys
@@ -155,7 +156,7 @@ elif op == "21":
     ║  computer systems is illegal. User assumes full responsibility ║
     ║  for any misuse of this software.                              ║
     ║                                                                ║
-    ║  Repository: github.com/mishakorzik/AllHackingTools            ║
+    ║  Repository: github.com/Frost230/AllHackingToolsWindows-Edition║
     ║                                                                ║
     ╚════════════════════════════════════════════════════════════════╝
     """)

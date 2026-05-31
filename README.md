@@ -11,7 +11,7 @@
 ---
 
 ## Frost - Sovietic - Society
-**Segurança Cibernética Avançada | Pesquisa e Educação**
+**Team Society | Purificanto**
 
 </div>
 
@@ -82,8 +82,8 @@ Redes e Proxies
 #### 1. Clonar o Repositório
 
 ```powershell
-git clone https://github.com/mishakorzik/AllHackingTools
-cd AllHackingTools
+git clone https://github.com/Frost230/AllHackingToolsWindows-Edition
+cd AllHackingToolsWindows-Edition
 ```
 
 #### 2. Verificar Python
@@ -271,7 +271,7 @@ Para contribuir com o projeto:
 ## Reportar Problemas
 
 Problemas e bugs podem ser reportados em:
-https://github.com/mishakorzik/AllHackingTools/issues
+https://github.com/Frost230/AllHackingToolsWindows-Edition/issues
 
 ---
 
@@ -290,9 +290,9 @@ https://github.com/mishakorzik/AllHackingTools/issues
 
 | Canal | Link |
 |-------|------|
-| GitHub | https://github.com/mishakorzik/AllHackingTools |
-| Issues | https://github.com/mishakorzik/AllHackingTools/issues |
-| Discussões | https://github.com/mishakorzik/AllHackingTools/discussions |
+| GitHub | https://github.com/Frost230/AllHackingToolsWindows-Edition |
+| Creator | Frost230 |
+| Discord | https://discord.gg/k7WruDMbmr |
 
 ---
 
@@ -330,6 +330,7 @@ O usuário concorda que:
 ## Créditos
 
 - Autor Original: Misha Korzhik (https://github.com/mishakorzik)
+- Adaptação Windows: Frost230 (https://github.com/Frost230)
 - Adaptação Windows: Frost - Sovietic - Society
 - Comunidade: Contribuidores e reportadores de bugs
 

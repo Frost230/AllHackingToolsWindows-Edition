@@ -152,8 +152,8 @@ O acesso não autorizado a sistemas é ilegal. Você assume total responsabilida
 
 ## 🎓 Suporte e Comunidade
 
-- **GitHub**: https://github.com/mishakorzik/AllHackingTools
-- **Issues**: https://github.com/mishakorzik/AllHackingTools/issues
+- **GitHub**: https://github.com/Frost230/AllHackingToolsWindows-Edition
+- **Issues**: https://github.com/Frost230/AllHackingToolsWindows-Edition/issues
 - **Discussões**: https://github.com/mishakorzik/AllHackingTools/discussions
 
 ---
