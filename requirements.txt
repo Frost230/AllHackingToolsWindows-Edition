@@ -1,0 +1,31 @@
+# AllHackingTools - Dependencies
+# Python 3.8+
+
+# Core dependencies
+requests>=2.25.0
+urllib3>=1.26.0
+beautifulsoup4>=4.9.0
+colorama>=0.4.4
+
+# Networking and security
+scapy>=2.4.4
+netaddr>=0.8.0
+
+# Data processing
+pandas>=1.2.0
+numpy>=1.20.0
+
+# Exploitation and scanning
+pyshark>=0.6
+
+# API and web tools
+flask>=2.0.0
+Werkzeug>=2.0.0
+
+# Utilities
+pycryptodome>=3.10.0
+paramiko>=2.7.0
+pexpect>=4.8.0
+
+# System utilities
+psutil>=5.8.0

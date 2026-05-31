@@ -1,125 +1,183 @@
-#!/usr/bin/python3
-#Copyright 2021 AllHackingTools
-#Written by : Misha Korzhik
-#Github     : http://github.com/mishakorzik                                                                           
+
 import os
 import time
 import sys
+import platform
+import subprocess
 
-os.system("clear")
-os.system("cd && cd AllHackingTools")
-os.system("bash Logo.sh")
-os.system("bash src/MenuOps.sh")
+# Detect OS and adjust commands
+IS_WINDOWS = platform.system() == "Windows"
+CLEAR_CMD = "cls" if IS_WINDOWS else "clear"
 
-op = str(input("Options: "))
-if op == "1":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/IpMenu.py")
-elif op == "2":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/RouterMenu.py")
-elif op == "3":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/MailMenu.py")
-elif op == "4":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/WebMenu.py")
-elif op == "5":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/CamHackMenu.py")
-elif op == "6":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/AndroidMenu.py")
-elif op == "7":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/SQLinjectionMenu.py")
-elif op == "8":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/SocialMenu.py")
-elif op == "9":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/SpamMenu.py")
-elif op == "10":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/AnalistickMenu.py")
-elif op == "11":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/DarkSearchMenu.py")
-elif op == "12":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/PhishingMenu.py")
-elif op == "13":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/PassworldMenu.py")
-elif op == "14":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/WordlistGeneratorMenu.py")
-elif op == "15":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/XSSAttackMenu.py")
-elif op == "16":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/discordMenu.py")
-elif op == "17":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/telegramMenu.py")
-elif op == "18":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/Other.py")
-elif op == "19":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 Files/TermuxS.py")
+def clear_screen():
+    os.system(CLEAR_CMD)
+
+def run_script(script_path):
+    """Execute Python scripts with proper error handling"""
+    if not os.path.exists(script_path):
+        print(f"Error: File not found - {script_path}")
+        return False
+    try:
+        exec(open(script_path).read())
+        return True
+    except Exception as e:
+        print(f"Error executing {script_path}: {e}")
+        return False
+
+# Banner
+clear_screen()
+print("""
+╔══════════════════════════════════════════════════════════════════════╗
+║                                                                      ║
+║               ╔═══════════════════════════════════════╗              ║
+║               ║  All Hacking Tools - Windows Edition  ║              ║
+║               ║         Version 2.7.4 (Windows)       ║              ║
+║               ╚═══════════════════════════════════════╝              ║
+║                                                                      ║
+║  A Comprehensive Penetration Testing Suite for Security Experts     ║
+║                                                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+""")
+
+print("\n" + "="*70)
+print("MAIN MENU".center(70))
+print("="*70 + "\n")
+
+menu_options = [
+    "1.  IP Hacking & Network Tools",
+    "2.  Router Hacking Tools",
+    "3.  Email & Mail Tools",
+    "4.  Web Attack Tools",
+    "5.  Camera Hacking Tools",
+    "6.  Android Tools",
+    "7.  SQL Injection Tools",
+    "8.  Social Media Hacking",
+    "9.  SPAM & DDOS Tools",
+    "10. Analytic Tools",
+    "11. Dark Web Search",
+    "12. Phishing Tools",
+    "13. Password Cracking",
+    "14. Wordlist Generator",
+    "15. XSS Attack Tools",
+    "16. Discord Tools",
+    "17. Telegram Tools",
+    "18. Other Tools",
+    "19. Termux Simulator",
+    "20. Settings",
+    "21. License Info",
+    "22. Exit",
+]
+
+for option in menu_options:
+    print(f"   {option}")
+
+print("\n" + "="*70 + "\n")
+op = str(input("Select an option (1-22): ")).strip()
+
+# Get the script directory
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+
+# Map options to files
+options_map = {
+    "1": ("Files/IpMenu.py", "IP Hacking"),
+    "2": ("Files/RouterMenu.py", "Router Hacking"),
+    "3": ("Files/MailMenu.py", "Mail Tools"),
+    "4": ("Files/WebMenu.py", "Web Attack"),
+    "5": ("Files/CamHackMenu.py", "Camera Hacking"),
+    "6": ("Files/AndroidMenu.py", "Android Tools"),
+    "7": ("Files/SQLinjectionMenu.py", "SQL Injection"),
+    "8": ("Files/SocialMenu.py", "Social Media"),
+    "9": ("Files/SpamMenu.py", "SPAM Tools"),
+    "10": ("Files/AnalistickMenu.py", "Analytics"),
+    "11": ("Files/DarkSearchMenu.py", "Dark Search"),
+    "12": ("Files/PhishingMenu.py", "Phishing"),
+    "13": ("Files/PassworldMenu.py", "Password Cracking"),
+    "14": ("Files/WordlistGeneratorMenu.py", "Wordlist Generator"),
+    "15": ("Files/XSSAttackMenu.py", "XSS Attack"),
+    "16": ("Files/discordMenu.py", "Discord Tools"),
+    "17": ("Files/telegramMenu.py", "Telegram Tools"),
+    "18": ("Files/Other.py", "Other Tools"),
+    "19": ("Files/TermuxS.py", "Termux Simulator"),
+}
+
+if op in options_map:
+    script_path, tool_name = options_map[op]
+    full_path = os.path.join(SCRIPT_DIR, script_path)
+    
+    clear_screen()
+    print(f"\n{'='*70}")
+    print(f"Loading {tool_name}...".center(70))
+    print(f"{'='*70}\n")
+    time.sleep(0.5)
+    
+    try:
+        if full_path.endswith('.py'):
+            subprocess.run([sys.executable, full_path], check=False)
+        else:
+            os.system(full_path)
+    except Exception as e:
+        print(f"Error: Could not launch {tool_name}")
+        print(f"Details: {e}")
+        time.sleep(2)
+    
+    # Restart menu
+    clear_screen()
+    exec(open(__file__).read())
+
 elif op == "20":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("cd && cd AllHackingTools && python2 .settings/settingsMenu.py")
+    print("\nSettings Menu...")
+    settings_path = os.path.join(SCRIPT_DIR, ".settings/settingsMenu.py")
+    if os.path.exists(settings_path):
+        subprocess.run([sys.executable, settings_path], check=False)
+    else:
+        print("Settings menu not found.")
+    time.sleep(1)
+    clear_screen()
+    exec(open(__file__).read())
+
 elif op == "21":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("clear && cd && cd AllHackingTools && bash .settings/LICENSE.sh && cd && cd AllHackingTools && python3 src/Timer2.py && python2 MainMenu.py")
+    clear_screen()
+    print("""
+    ╔════════════════════════════════════════════════════════════════╗
+    ║                     LICENSE INFORMATION                        ║
+    ╠════════════════════════════════════════════════════════════════╣
+    ║                                                                ║
+    ║  AllHackingTools - Open Source Penetration Testing Suite      ║
+    ║  Copyright © 2021-2026                                         ║
+    ║                                                                ║
+    ║  License: GNU General Public License v3.0                     ║
+    ║  Author: Misha Korzhik                                         ║
+    ║  Windows Adaptation: 2026                                      ║
+    ║                                                                ║
+    ║  DISCLAIMER:                                                   ║
+    ║  This tool is provided for educational and authorized          ║
+    ║  security testing purposes only. Unauthorized access to        ║
+    ║  computer systems is illegal. User assumes full responsibility ║
+    ║  for any misuse of this software.                              ║
+    ║                                                                ║
+    ║  Repository: github.com/mishakorzik/AllHackingTools            ║
+    ║                                                                ║
+    ╚════════════════════════════════════════════════════════════════╝
+    """)
+    time.sleep(3)
+    clear_screen()
+    exec(open(__file__).read())
+
 elif op == "22":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- time.sleep(1)
- os.system("cd $HOME && git clone https://github.com/mishakorzik/AutoUpdateMyTools && cd AutoUpdateMyTools && bash AllHackingToolupdate.sh")
- #os.system("cd && cd AllHackingTools && bash src/UpdateTool.sh")
-elif op == "23":
- os.system("bash src/Inf.sh")
- time.sleep(0.3)
- os.system("bash src/About.sh")
-elif op == "13324715":
- print("[DEBUG] Developer mode successfully enabled!")
- time.sleep(0.8)
- os.system("cd && cd AllHackingTools && cd .settings && mv DesingLogo.py /data/data/com.termux/files/home/AllHackingTools/.temp/ && mv DesingMenu.py /data/data/com.termux/files/home/AllHackingTools/.temp/")
- print("[DEBUG] Please restart AllHackingTools!")
- os.system("cd && cd AllHackingTools && mv MainMenu.py /data/data/com.termux/files/home/AllHackingTools/.temp/temp && cd .settings && cd debug && cp MainMenu.py /data/data/com.termux/files/home/AllHackingTools/")
- print("[DEBUG] Warning! Customization has been disabled.")
-elif op == "24":
- os.system("clear && cd && cd AllHackingTools && bash Logo.sh")
- print("\033[1;31;40mExiting System...")
- time.sleep(0.7)
+    clear_screen()
+    print("""
+    ╔════════════════════════════════════════════════════════════════╗
+    ║                                                                ║
+    ║            Thank you for using AllHackingTools!                ║
+    ║                    Exiting System...                           ║
+    ║                                                                ║
+    ╚════════════════════════════════════════════════════════════════╝
+    """)
+    time.sleep(2)
+    sys.exit(0)
+
 else:
- print("\033[1;31;40mInvalid input. Reloading Tools")
- time.sleep(1.6)
- os.system("cd")
- os.system("cd AllHackingTool")
- os.system("python2 MainMenu.py")
+    clear_screen()
+    print("\n[ERROR] Invalid input. Please select a valid option (1-22)")
+    time.sleep(1.5)
+    exec(open(__file__).read())

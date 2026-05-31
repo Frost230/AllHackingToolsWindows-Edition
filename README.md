@@ -1,153 +1,354 @@
-<img width="99.9%" src="https://raw.githubusercontent.com/mishakorzik/mishakorzik.menu.io/master/img/Logo/IMG-cd518796cb4b0527368a1b9dd67a8889-V.jpg"/>
+# AllHackingTools - Windows Edition
 
-<p align="center">
-<a href="https://github.com/mishakorzik/AllHackingTools"><img title="Version" src="https://img.shields.io/badge/Version-2.7.4-yellow?style=for-the-badge&logo="></a>
-<a href="https://github.com/mishakorzik/AllHackingTools/blob/main/LICENSE"><img title="License" src="https://img.shields.io/badge/License-GNU-brightgreen?style=for-the-badge&logo=gnu"></a>
-<a href=""><img title="Python" src="https://img.shields.io/badge/Python-3.8-red?style=for-the-badge&logo=python"></a>
-<a href="https://github.com/mishakorzik"><img title="Report" src="https://img.shields.io/badge/Copyring-2021-red?style=for-the-badge&logo=github"></a>
-<a href="https://github.com/mishakorzik"><img title="Autor" src="https://img.shields.io/badge/Author-mishakorzik-blue?style=for-the-badge&logo=github"></a>
+<div align="center">
 
-</p>
-
-<p align="center">
-• <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/LICENSE">License</a> 
-• <a href="https://github.com/mishakorzik/AllHackingTools/issues">Issues</a> 
-• <a href="https://github.com/mishakorzik/AllHackingTools/projects">Project</a> 
-• <a href="https://github.com/mishakorzik/AllHackingTools/wiki">Wikipedia</a> •
-
-</p>
-
-> AllHackingTools: is a system designed to automate the download process and install various tools for penetration testing.
-
----------------------
-
-#### Hi, if you want to set up a termux quickly, here you are! More Hacking tools with one tool!
-
-> I am not responsible for your actions. By downloading software from this repository, you agree to the [license](https://github.com/mishakorzik/AllHackingTools/blob/main/LICENSE).
-
----------
-## Supported systems
-#### will download 5-20 minutes
-
-<a href="https://github.com/mishakorzik"><img title="Termux" src="https://img.shields.io/badge/Supported-Termux-blue?style=for-the-badge&logo=github"></a>
-
-**Here on these systems works AllHackingTools** <br>
-## Tool tested on:
-
-<a href="https://github.com/mishakorzik"><img title="Termux" src="https://img.shields.io/badge/Tested on-Termux-blue?style=for-the-badge&logo=github"></a>
-
-------------------------------
-> If you do not understand anything then there is a [translate](#Translate).
-
-## New features:  <img width="2.1%" src="https://raw.githubusercontent.com/mishakorzik/mishakorzik.menu.io/master/img/other/code-slash.svg"/>
-
-**1) New Tools And functions**
-- New tools for penetration testing. And many new opportunities.
-
-**2) Castomization and desing**
-- Now a new customization for the terminal has been added, and a new design has been added.
-
-**3) New Desing And functions**
-- The AllHackingTools installer has been updated it has got a new design and many features to check packages.
-
-**4) New design for download and update**
-- Now added the ability to quickly update AllHackingTools and new design, download, and update AllHackingTools.
-
-**5) Fixed More Bugs**
-- Fixed many bugs in the system, now AllHackingTools works faster and more stable
-
-**6) Run Tools**
-- The user can now run the tools directly from AllHackingTools, even though they are already installed.
-
-**7) Restart AllHackingTools**
-- And when you run a tool and exit it, AllHackingTools automatically restarts.
+![Version](https://img.shields.io/badge/Version-2.7.4%20Windows-yellow?style=for-the-badge&logo=windows&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.8%2B-red?style=for-the-badge&logo=python&logoColor=white)
+![License](https://img.shields.io/badge/License-GNU-brightgreen?style=for-the-badge&logo=gnu)
+![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-blue?style=for-the-badge&logo=windows&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 
 ---
-<a id="installing"></a>
-## Installing <img width="2.5%" src="https://raw.githubusercontent.com/mishakorzik/mishakorzik.menu.io/master/img/other/download.svg"/>
 
-```
-#Upgrade all & full packages
-apt update
-apt upgrade
+## Frost - Sovietic - Society
+**Segurança Cibernética Avançada | Pesquisa e Educação**
 
-#Add your termux permision
-termux-setup-storage
+</div>
 
-#Install package git
-apt install git
+---
 
-#clone this repository
+## Sobre o Projeto
+
+AllHackingTools é uma plataforma integrada de ferramentas para testes de penetração, avaliação de segurança e auditoria de infraestrutura de rede. A versão Windows foi desenvolvida para profissionais de segurança que necessitam de ferramentas robustas em ambiente de desktop.
+
+Este projeto está associado à **Frost - Sovietic - Society**, organização dedicada a pesquisa em segurança cibernética, educação e desenvolvimento de metodologias de teste de vulnerabilidades.
+
+> AVISO LEGAL: Este software destina-se exclusivamente a fins educacionais e testes de segurança autorizados. O acesso não autorizado a sistemas de computador constitui crime. O usuário assume total responsabilidade pelo uso inadequado desta ferramenta.
+
+---
+
+## Funcionalidades Principais
+
+Reconhecimento de Informações
+- Coleta de dados e análise de IP
+- Geolocalização e consulta de dados públicos
+
+Ferramentas de Rede
+- Análise de roteadores
+- Monitoramento de protocolo Wi-Fi
+- Varredura de portas
+
+Email e Servidores
+- Exploração de servidores SMTP
+- Enumeração de servidores de email
+
+Aplicações Web
+- Detecção de SQL Injection
+- Análise de Cross-Site Scripting (XSS)
+- Fingerprinting de servidores web
+
+Dispositivos Móveis
+- Ferramentas para análise Android
+- Exploração de câmeras IP
+
+Criptografia
+- Rainbow Tables
+- Cracking de hashes
+- Geração de wordlists
+
+Engenharia Social
+- Criação de páginas de phishing
+- Reconhecimento em redes sociais
+- Análise de dados públicos
+
+Redes e Proxies
+- Configuração de proxies
+- Gerenciamento de VPN
+- Análise de tráfego
+
+---
+
+## Instalação
+
+### Pré-requisitos
+
+- Windows 10 ou superior (64-bit)
+- Python 3.8 ou superior
+- Git
+- Conexão com a Internet
+
+### Processo de Instalação
+
+#### 1. Clonar o Repositório
+
+```powershell
 git clone https://github.com/mishakorzik/AllHackingTools
-
-#cd to directory allhackingtools
 cd AllHackingTools
-
-#Start script to install system
-bash Install.sh
 ```
 
-**if the error and the command does not work: cd AllHackingTools && bash fix.sh**
+#### 2. Verificar Python
 
-**And when he writes a big rainbow button: 
-Done, everything is ready! Wait until you can write to the terminal.**
-
-```bash
-#configure ngrok
-ngrok authtoken <↖️sеlеct free authtoken>
-
-#start ngrok
-ngrok http 80
+```powershell
+python --version
+pip --version
 ```
 
-<a id="viewmenu"></a>
-#### Run command to start AllHackingTools: msdconsole
-## AllHackingTool Menu:  <img width="2.1%" src="https://raw.githubusercontent.com/mishakorzik/mishakorzik.menu.io/master/img/other/aspect-ratio-fill.svg"/>
-- <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">Information Gathering</a>
-- <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">Exploitation Tools</a>
-- <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">Sniffing and Spoofing</a>
-- <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">Web Attack Tools</a>
-- <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">Cam Hacking Tools</a>
-- <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">Remote Trojan RAT</a>
-- <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">SQL Injection Tools</a>
-- <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">SocialMedia Bruteforce</a>
-     - <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">SocialMedia Finder</a>
-- <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">DDOS Attack Tools</a>
-- <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">Phishing Attack Tools</a>
-- <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">Hash Cracking Tools</a>
-- <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">Worldlist Generator</a>
-- <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">XSS Attack Tools</a>
-- <a href="https://github.com/mishakorzik">Discord Leaks</a>
-- <a href="https://github.com/mishakorzik">Telegram Info</a>
-- <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">Web Crawling</a>
-- <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">Wireless attack Tools</a>
-- <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">Other Tools</a>
-     - <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">Free Proxy</a>
-     - <a href="https://github.com/mishakorzik/AllHackingTools/blob/main/.github/TOOLS.md">Mix Tools</a>
+#### 3. Instalar Dependências
 
-<details id="missing-code-coverage">
-  <summary>New Commands</summary>
+```powershell
+pip install -r requirements.txt
+```
 
-##### AllHackingTools adds new commands for the terminal! All commands below
+#### 4. Executar Aplicação
 
-```bash
-msdconsole : start AllHackingTools
-msdServer  : Check AllHackingTools server
-msdc       : start AllHackingTools 
-Theme      : Select Termux Theme
-Standart   : Select default keys
-edit       : Select nano keys
+```powershell
+python MainMenu.py
+```
 
-Others commands:
+---
 
-system : View My System
-sys    : View My System
+## Método Alternativo: Scripts Automáticos
 
-Fonts Commands:
+### Via Batch (CMD)
 
-figlet -f puffy  AND  toilet -f puffy
-figlet -f poison  AND  toilet -f poison
-figlet -f avatar   AND  toilet -f avatar
+```cmd
+start.bat
+```
+
+### Via PowerShell
+
+```powershell
+powershell -ExecutionPolicy Bypass -File start.ps1
+```
+
+Os scripts verificam automaticamente as dependências e as instalam, se necessário.
+
+---
+
+## Configuração em Variáveis de Ambiente
+
+Para facilitar o acesso, configure um alias no PowerShell:
+
+```powershell
+# Abra PowerShell como Administrador
+notepad $PROFILE
+
+# Adicione a seguinte linha:
+function allhacking { python "C:\Users\SeuUsuario\AllHackingTools\MainMenu.py" }
+
+# Salve e execute:
+. $PROFILE
+
+# Agora pode executar de qualquer diretório:
+allhacking
+```
+
+---
+
+## Menu Principal
+
+```
+AllHackingTools - Windows Edition
+Version 2.7.4
+
+1.  IP Hacking & Network Tools
+2.  Router Hacking Tools
+3.  Email & Mail Tools
+4.  Web Attack Tools
+5.  Camera Hacking Tools
+6.  Android Tools
+7.  SQL Injection Tools
+8.  Social Media Hacking
+9.  SPAM & DDOS Tools
+10. Analytic Tools
+11. Dark Web Search
+12. Phishing Tools
+13. Password Cracking
+14. Wordlist Generator
+15. XSS Attack Tools
+16. Discord Tools
+17. Telegram Tools
+18. Other Tools
+19. Termux Simulator
+20. Settings
+21. License Information
+22. Exit
+```
+
+---
+
+## Solução de Problemas
+
+### Python não reconhecido
+
+Adicione Python ao PATH do Windows:
+1. Pressione Win+X
+2. Selecione "Ajustes Avançados do Sistema"
+3. Clique em "Variáveis de Ambiente"
+4. Adicione o caminho do Python ao PATH
+5. Reinicie o terminal
+
+### Erro de Módulo
+
+```powershell
+python -m pip install --upgrade pip
+pip install --force-reinstall -r requirements.txt
+```
+
+### Erro de Permissão de Execução
+
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+```
+
+### Git não instalado
+
+Baixe de: https://git-scm.com/download/win
+
+Ou use Chocolatey:
+```powershell
+choco install git
+```
+
+---
+
+## Estrutura do Projeto
+
+```
+AllHackingTools/
+├── MainMenu.py
+├── README.md
+├── WINDOWS_SETUP.md
+├── requirements.txt
+├── start.bat
+├── start.ps1
+├── Files/
+│   ├── IpMenu.py
+│   ├── RouterMenu.py
+│   ├── WebMenu.py
+│   ├── PhishingMenu.py
+│   ├── SQLinjectionMenu.py
+│   └── [outras ferramentas]
+├── src/
+│   ├── Logo.sh
+│   ├── MenuOps.sh
+│   └── [scripts auxiliares]
+├── Termux-os/
+├── Themes/
+└── Castom/
+```
+
+---
+
+## Boas Práticas de Segurança
+
+1. Execute em máquina virtual isolada
+2. Use conexão VPN ou Proxy
+3. Mantenha logs de atividades
+4. Teste apenas em ambientes autorizados
+5. Atualize dependências regularmente
+
+Recomendações de VPN:
+- ProtonVPN
+- NordVPN
+- Windscribe
+- ExpressVPN
+
+---
+
+## Contribuições
+
+Para contribuir com o projeto:
+
+1. Faça fork do repositório
+2. Crie uma branch para sua feature
+3. Realize commit de suas mudanças
+4. Faça push para a branch
+5. Abra um Pull Request
+
+---
+
+## Reportar Problemas
+
+Problemas e bugs podem ser reportados em:
+https://github.com/mishakorzik/AllHackingTools/issues
+
+---
+
+## Changelog - Windows Edition
+
+### v2.7.4 Windows (2026)
+- Adaptação completa para Windows 10/11
+- Suporte a PowerShell e CMD
+- Menu interface reescrita
+- Correção de compatibilidade de caminhos
+- Documentação expandida
+
+---
+
+## Suporte
+
+| Canal | Link |
+|-------|------|
+| GitHub | https://github.com/mishakorzik/AllHackingTools |
+| Issues | https://github.com/mishakorzik/AllHackingTools/issues |
+| Discussões | https://github.com/mishakorzik/AllHackingTools/discussions |
+
+---
+
+## Licença
+
+GNU General Public License v3.0
+
+```
+AllHackingTools - GNU GPL v3
+Copyright © 2021-2026 Misha Korzhik
+Windows Adaptation © 2026
+Desenvolvido em associação com Frost - Sovietic - Society
+```
+
+---
+
+## Aviso Legal
+
+Este software é fornecido sem garantias de qualquer tipo. O autor não é responsável por:
+
+- Uso inadequado desta ferramenta
+- Danos causados pelo mau uso
+- Violação de leis locais ou internacionais
+- Acesso não autorizado a sistemas
+- Roubo de dados ou informações
+
+O usuário concorda que:
+1. Utilizará a ferramenta apenas em sistemas que possui ou tem autorização
+2. Testará apenas em ambientes controlados
+3. Respeitará todas as legislações aplicáveis
+4. Compreende que acesso não autorizado é crime
+
+---
+
+## Créditos
+
+- Autor Original: Misha Korzhik (https://github.com/mishakorzik)
+- Adaptação Windows: Frost - Sovietic - Society
+- Comunidade: Contribuidores e reportadores de bugs
+
+---
+
+## Associação
+
+Esta ferramenta está desenvolvida sob os princípios de pesquisa e educação em segurança cibernética da **Frost - Sovietic - Society**, organização dedicada ao avanço do conhecimento em segurança da informação e metodologias de teste de vulnerabilidades.
+
+---
+
+<div align="center">
+
+**Frost - Sovietic - Society**
+Segurança Cibernética Avançada
+
+[Voltar ao Topo](#allhackingtools---windows-edition)
+
+</div>
 figlet -f modular  AND  toilet -f modular
 figlet -f crazy   AND  toilet -f crazy
 figlet -f bloody  AND  toilet -f bloody
